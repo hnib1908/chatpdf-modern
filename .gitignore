@@ -1,21 +1,23 @@
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
 .venv/
 venv/
+.pytest_cache/
 
-# Dữ liệu runtime của app (KHÔNG commit — máy khác chạy sẽ tự tạo lại)
+# Runtime artifacts & caches
 PDF_ChromaDB/
-chat_history.db
+cache/
 tmp/
+chat_history.db
 benchmark/results.csv
 benchmark/output/
 
-# Secrets
+# Secrets & IDE
 .env
-
-# VS Code
 .vscode/
+.idea/
 
 # OS
 .DS_Store
